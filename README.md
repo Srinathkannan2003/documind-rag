@@ -82,6 +82,12 @@ documind/
 ├── .env.example
 └── README.md
 ```
+## Screenshots
+
+![S1](Screenshots/S1.png)
+
+![S2](Screenshots/S2.png)
+
 
 ## Prerequisites
 
